@@ -229,13 +229,171 @@ antara rekayasa perangkat lunak dan pengolahan data.
 
 ## 03. Proyek Unggulan
 
-| Proyek                      | Bidang                    |
-| --------------------------- | ------------------------- |
-| Sentapera                   | NLP dan Analisis Sentimen |
-| X Scraping Tool             | Data Collection           |
-| Laravel Auth                | Backend Development       |
-| Wine Quality Classification | Machine Learning          |
-| CI4 Email Auth              | Web Development           |
+<div align="center">
+
+<img src="./assets/sections/projects.svg"
+     width="100%"
+     alt="Featured Projects"/>
+
+</div>
+
+### Flagship Project — Sentapera
+
+<div align="center">
+
+<img src="./assets/projects/sentapera/card.svg"
+     width="100%"
+     alt="Sentapera Flagship Project"/>
+
+</div>
+
+**Sentapera** merupakan sistem analisis sentimen masyarakat
+terhadap kebijakan Tabungan Perumahan Rakyat (Tapera)
+berdasarkan data media sosial X.
+
+Sistem ini mengintegrasikan model Machine Learning dengan
+dashboard berbasis Laravel dan Python untuk mendukung
+analisis sentimen, visualisasi hasil penelitian, serta
+eksplorasi proses pengolahan teks.
+
+#### Teknologi
+
+<div align="center">
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+</div>
+
+#### Fitur Utama
+
+- Analisis sentimen menggunakan Complement Naive Bayes
+  dan Support Vector Machine.
+- Implementasi 16 konfigurasi model klasifikasi.
+- Pengujian dengan rasio 6:4, 7:3, 8:2, dan 9:1.
+- Text preprocessing dan pembobotan TF-IDF.
+- Seleksi fitur menggunakan Information Gain.
+- Visualisasi confusion matrix dan classification report.
+- Perbandingan performa model.
+- Visualisasi proses ekstraksi dan seleksi fitur.
+- Riwayat prediksi dan ekspor hasil analisis.
+
+#### Tampilan Aplikasi
+
+<div align="center">
+
+<img src="./assets/projects/sentapera/dashboard.png"
+     width="100%"
+     alt="Sentapera Dashboard"/>
+
+</div>
+
+<details>
+<summary><b>Lihat fitur aplikasi lainnya</b></summary>
+
+<br/>
+
+#### Text Preprocessing
+
+![Preprocessing](./assets/projects/sentapera/preprocessing.png)
+
+#### Ekstraksi dan Seleksi Fitur
+
+![Feature Extraction](./assets/projects/sentapera/feature-extraction.png)
+
+#### Analisis Sentimen
+
+![Prediction](./assets/projects/sentapera/prediction.png)
+
+#### Evaluasi Model
+
+![Evaluation](./assets/projects/sentapera/evaluation.png)
+
+</details>
+
+<details>
+<summary><b>Arsitektur Sistem</b></summary>
+
+<br/>
+
+```mermaid
+flowchart TD
+    U["Web Browser"] --> L["Laravel Application"]
+    L --> A["Python API"]
+    A --> P["Text Preprocessing"]
+    P --> T["TF-IDF"]
+    T --> I{"Information Gain?"}
+    I -->|Ya| G["Feature Selection"]
+    I -->|Tidak| M{"Model Selection"}
+    G --> M
+    M --> C["Complement Naive Bayes"]
+    M --> S["Support Vector Machine"]
+    C --> R["Prediction Result"]
+    S --> R
+    R --> L
+
+    classDef primary fill:#142E48,stroke:#1F6FEB,color:#F0F6FC
+    classDef model fill:#161B22,stroke:#58A6FF,color:#C9D1D9
+
+    class U,L,A,P,T,G,R primary
+    class C,S model
+```
+
+</details>
+
+---
+
+### Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/rigenputra02/Xscrapping-tool">
+    <img src="./assets/projects/xscraping-tool/card.svg"
+         width="48%"
+         alt="X Scraping Tool"/>
+</a>
+
+<img src="./assets/projects/laravel-auth/card.svg"
+     width="48%"
+     alt="Laravel Auth"/>
+
+<img src="./assets/projects/wine-quality/card.svg"
+     width="48%"
+     alt="Wine Quality Classification"/>
+
+<img src="./assets/projects/ci4-email-auth/card.svg"
+     width="48%"
+     alt="CodeIgniter Email Auth"/>
+
+</div>
+
+---
+
+### Additional Projects
+
+<div align="center">
+
+<img src="./assets/projects/flutter-odoo/card.svg"
+     width="48%"
+     alt="Flutter and Odoo Integration"/>
+
+<img src="./assets/projects/spk/card.svg"
+     width="48%"
+     alt="Decision Support System"/>
+
+<img src="./assets/projects/java-gui/card.svg"
+     width="48%"
+     alt="Java GUI Application"/>
+
+</div>
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Lihat_Seluruh_Repository-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rigenputra02?tab=repositories)
+
+</div>
 
 <!-- ================================================== -->
 <!-- FOOTER                                             -->

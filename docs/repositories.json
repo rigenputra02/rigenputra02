@@ -1,0 +1,58 @@
+﻿[
+    {
+        "name":  "aplikasi-blog-220605110015",
+        "html_url":  "https://github.com/rigenputra02/aplikasi-blog-220605110015",
+        "language":  "Blade",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "blog-keren",
+        "html_url":  "https://github.com/rigenputra02/blog-keren",
+        "language":  "Hack",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "Kasir-Apps",
+        "html_url":  "https://github.com/rigenputra02/Kasir-Apps",
+        "language":  "Blade",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "koperasi-api",
+        "html_url":  "https://github.com/rigenputra02/koperasi-api",
+        "language":  "PHP",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "perpus-web",
+        "html_url":  "https://github.com/rigenputra02/perpus-web",
+        "language":  "PHP",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "rigenputra02",
+        "html_url":  "https://github.com/rigenputra02/rigenputra02",
+        "language":  null,
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "Scrap-tweets",
+        "html_url":  "https://github.com/rigenputra02/Scrap-tweets",
+        "language":  "Jupyter Notebook",
+        "private":  false,
+        "archived":  false
+    },
+    {
+        "name":  "sentapera2024",
+        "html_url":  "https://github.com/rigenputra02/sentapera2024",
+        "language":  "Blade",
+        "private":  false,
+        "archived":  false
+    }
+]
