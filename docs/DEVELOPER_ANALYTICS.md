@@ -87,3 +87,44 @@ README integration is currently maintained manually.
 - Verify desktop and mobile readability.
 - Consider self-hosted or GitHub Actions alternatives
   if public providers become unavailable.
+
+## Revision v0.7.1
+
+### Incident Report
+
+- GitHub Readme Stats: HTTP 503
+- Top Languages: HTTP 503
+- GitHub Profile Trophy: HTTP 402
+
+### Resolution
+
+- Replace GitHub Stats with locally generated SVG.
+- Replace Top Languages with locally generated SVG.
+- Retrieve public data through GitHub REST API.
+- Automate updates using GitHub Actions.
+- Retain Contribution Streak and Activity Graph.
+- Disable GitHub Profile Trophy.
+
+### Automation
+
+- Generator: scripts/generate_analytics.py
+- Workflow: .github/workflows/developer-analytics.yml
+- Schedule: Daily at 17:00 UTC
+- Authentication: Built-in GITHUB_TOKEN
+
+### Data Scope
+
+- Public repositories
+- Public profile statistics
+- Language distribution by source code bytes
+- Fork repositories excluded from language analysis
+- Profile repository excluded from language analysis
+
+### Limitations
+
+- Private repository data is not included.
+- Commit, pull request and issue totals are not
+  implemented in the local overview.
+- REST API rate limits still apply.
+- External streak and activity services may experience
+  downtime.

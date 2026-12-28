@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="580"
+        height="350"
+        viewBox="0 0 580 350"
+        role="img"
+        aria-label="Most Used Languages">
+
+        <defs>
+            <linearGradient id="background"
+                x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#161B22"/>
+                <stop offset="100%" stop-color="#142E48"/>
+            </linearGradient>
+        </defs>
+
+        <rect x="1" y="1"
+            width="578"
+            height="348"
+            rx="14"
+            fill="url(#background)"
+            stroke="#30363D"/>
+
+        <rect x="1" y="20"
+            width="5"
+            height="310"
+            rx="2"
+            fill="#1F6FEB"/>
+
+        <g font-family="Segoe UI, Arial, sans-serif">
+
+            <text x="28" y="40"
+                font-size="24"
+                font-weight="700"
+                fill="#58A6FF">
+                Most Used Languages
+            </text>
+
+            <path d="M28 58H552"
+                stroke="#30363D"/>
+
+            
+            <text x="28" y="85"
+                font-size="15"
+                fill="#C9D1D9">
+                Jupyter Notebook
+            </text>
+
+            <text x="550" y="85"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                59.8%
+            </text>
+
+            <rect x="28" y="93"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="93"
+                width="310.90"
+                height="6"
+                rx="3" fill="#DA5B0B"/>
+        
+
+            <text x="28" y="115"
+                font-size="15"
+                fill="#C9D1D9">
+                PHP
+            </text>
+
+            <text x="550" y="115"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                17.5%
+            </text>
+
+            <rect x="28" y="123"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="123"
+                width="91.22"
+                height="6"
+                rx="3" fill="#4F5D95"/>
+        
+
+            <text x="28" y="145"
+                font-size="15"
+                fill="#C9D1D9">
+                Blade
+            </text>
+
+            <text x="550" y="145"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                11.8%
+            </text>
+
+            <rect x="28" y="153"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="153"
+                width="61.20"
+                height="6"
+                rx="3" fill="#F7523F"/>
+        
+
+            <text x="28" y="175"
+                font-size="15"
+                fill="#C9D1D9">
+                CSS
+            </text>
+
+            <text x="550" y="175"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                5.9%
+            </text>
+
+            <rect x="28" y="183"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="183"
+                width="30.58"
+                height="6"
+                rx="3" fill="#563D7C"/>
+        
+
+            <text x="28" y="205"
+                font-size="15"
+                fill="#C9D1D9">
+                JavaScript
+            </text>
+
+            <text x="550" y="205"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                1.6%
+            </text>
+
+            <rect x="28" y="213"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="213"
+                width="8.10"
+                height="6"
+                rx="3" fill="#F1E05A"/>
+        
+
+            <text x="28" y="235"
+                font-size="15"
+                fill="#C9D1D9">
+                Hack
+            </text>
+
+            <text x="550" y="235"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                1.0%
+            </text>
+
+            <rect x="28" y="243"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="243"
+                width="5.05"
+                height="6"
+                rx="3" fill="#58A6FF"/>
+        
+
+            <text x="28" y="265"
+                font-size="15"
+                fill="#C9D1D9">
+                Other
+            </text>
+
+            <text x="550" y="265"
+                text-anchor="end"
+                font-size="14"
+                fill="#8B949E">
+                2.5%
+            </text>
+
+            <rect x="28" y="273"
+                width="520" height="6"
+                rx="3" fill="#30363D"/>
+
+            <rect x="28" y="273"
+                width="12.95"
+                height="6"
+                rx="3" fill="#58A6FF"/>
+        
+
+            <path d="M28 305H552"
+                stroke="#30363D"/>
+
+            <text x="28" y="326"
+                font-size="12"
+                fill="#8B949E">
+                Updated: 2026-12-28 15:35 UTC
+            </text>
+
+            <text x="552" y="326"
+                text-anchor="end"
+                font-size="12"
+                fill="#8B949E">
+                GitHub REST API
+            </text>
+
+        </g>
+    </svg>

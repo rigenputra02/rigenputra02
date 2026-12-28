@@ -1,6 +1,6 @@
 
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "profile": {
         "username": "rigenputra02",
         "name": "Rigen Ferdian Saputra"
@@ -18,34 +18,38 @@
     },
     "statistics": {
         "enabled": true,
-        "show_icons": true,
-        "include_all_commits": true,
-        "locale": "id",
-        "border_radius": 12
+        "provider": "GitHub REST API",
+        "source": "local",
+        "output": "assets/statistics/github-stats.svg"
     },
     "languages": {
         "enabled": true,
-        "layout": "compact",
-        "langs_count": 8
+        "provider": "GitHub REST API",
+        "source": "local",
+        "exclude_forks": true,
+        "exclude_profile_repository": true,
+        "langs_count": 6,
+        "include_other": true,
+        "output": "assets/statistics/top-languages.svg"
     },
     "streak": {
-        "enabled": true
+        "enabled": true,
+        "provider": "https://streak-stats.demolab.com"
     },
     "activity_graph": {
         "enabled": true,
-        "area": true,
-        "hide_border": true
+        "provider": "https://github-readme-activity-graph.vercel.app"
     },
     "trophies": {
-        "enabled": true,
-        "theme": "algolia",
-        "column": 4,
-        "collapsible": true
+        "enabled": false,
+        "reason": "Provider returned HTTP 402"
     },
-    "providers": {
-        "statistics": "https://github-readme-stats.vercel.app",
-        "streak": "https://streak-stats.demolab.com",
-        "activity_graph": "https://github-readme-activity-graph.vercel.app",
-        "trophies": "https://github-profile-trophy.vercel.app"
+    "automation": {
+        "enabled": true,
+        "workflow": ".github/workflows/developer-analytics.yml",
+        "generator": "scripts/generate_analytics.py",
+        "schedule": "0 17 * * *",
+        "timezone": "UTC",
+        "manual_dispatch": true
     }
 }

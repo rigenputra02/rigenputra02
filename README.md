@@ -432,15 +432,15 @@ pemrograman pada repository GitHub saya.
 
 <table width="100%">
     <tr>
-        <td width="55%" align="center">
+        <td width="50%" align="center">
             <img
-                src="https://github-readme-stats.vercel.app/api?username=rigenputra02&show_icons=true&include_all_commits=true&bg_color=161B22&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D&border_radius=12&locale=id"
+                src="./assets/statistics/github-stats.svg"
                 width="100%"
                 alt="GitHub Statistics"/>
         </td>
-        <td width="45%" align="center">
+        <td width="50%" align="center">
             <img
-                src="https://github-readme-stats.vercel.app/api/top-langs/?username=rigenputra02&layout=compact&langs_count=8&bg_color=161B22&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=12&locale=id"
+                src="./assets/statistics/top-languages.svg"
                 width="100%"
                 alt="Most Used Languages"/>
         </td>
@@ -469,30 +469,20 @@ pemrograman pada repository GitHub saya.
 
 </div>
 
-<details>
-<summary><b>GitHub Achievements</b></summary>
-
-<br/>
-
-<div align="center">
-
-<img
-    src="https://github-profile-trophy.vercel.app/?username=rigenputra02&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4"
-    width="100%"
-    alt="GitHub Profile Trophies"/>
-
-</div>
-
-</details>
-
 ---
 
 <sub>
-Statistik dihasilkan secara dinamis melalui layanan pihak ketiga
-berdasarkan data GitHub yang dapat diakses. Pembaruan data
-bergantung pada mekanisme cache dan ketersediaan layanan.
-Distribusi bahasa pemrograman tidak merepresentasikan
-tingkat penguasaan teknologi.
+Statistik akun dan distribusi bahasa pemrograman
+dihasilkan melalui GitHub REST API dan diperbarui
+secara otomatis menggunakan GitHub Actions.
+
+Contribution Streak dan Activity Graph menggunakan
+layanan eksternal.
+
+Distribusi bahasa pemrograman dihitung berdasarkan
+ukuran kode pada repository publik non-fork,
+tidak termasuk repository profil, dan tidak
+merepresentasikan tingkat penguasaan teknologi.
 </sub>
 
 <div align="center">
