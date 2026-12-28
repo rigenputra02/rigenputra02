@@ -108,7 +108,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Bahasa Pemrograman
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=python,php,js,java,dart&theme=dark&perline=5"
      alt="Python, PHP, JavaScript, Java, Dart"/>
@@ -117,7 +117,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Web Development
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=laravel,html,css,bootstrap&theme=dark&perline=5"
      alt="Web Development"/>
@@ -131,7 +131,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Mobile Development
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark"
      alt="Flutter and Dart"/>
@@ -140,7 +140,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Data Science & Machine Learning
 
-<div align="center">
+<div align="left">
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -153,7 +153,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Natural Language Processing
 
-<div align="center">
+<div align="left">
 
 ![NLTK](https://img.shields.io/badge/NLTK-142E48?style=for-the-badge)
 ![Sastrawi](https://img.shields.io/badge/Sastrawi-142E48?style=for-the-badge)
@@ -165,7 +165,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### Database
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark"
      alt="Database Technologies"/>
@@ -174,7 +174,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### DevOps & Development Tools
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman&theme=dark&perline=5"
      alt="Development Tools"/>
@@ -189,7 +189,7 @@ dikembangkan, dan memberikan manfaat.
 
 ### System Integration
 
-<div align="center">
+<div align="left">
 
 ![Python API](https://img.shields.io/badge/Python_API-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
