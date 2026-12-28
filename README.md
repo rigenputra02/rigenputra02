@@ -98,13 +98,128 @@ dikembangkan, dan memberikan manfaat.
 
 ## 02. Teknologi dan Keahlian
 
+<div align="center">
+
+<img src="./assets/sections/technology.svg"
+     width="100%"
+     alt="Technology Stack"/>
+
+</div>
+
 ### Bahasa Pemrograman
 
-![Languages](https://skillicons.dev/icons?i=python,php,js,java,dart)
+<div align="center">
 
-### Framework dan Tools
+<img src="https://skillicons.dev/icons?i=python,php,js,java,dart&theme=dark&perline=5"
+     alt="Python, PHP, JavaScript, Java, Dart"/>
 
-![Tools](https://skillicons.dev/icons?i=laravel,flutter,mysql,docker,git,github,vscode)
+</div>
+
+### Web Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=laravel,html,css,bootstrap&theme=dark&perline=5"
+     alt="Web Development"/>
+
+<br/>
+
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-DD4814?style=for-the-badge&logo=codeigniter&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-142E48?style=for-the-badge)
+
+</div>
+
+### Mobile Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark"
+     alt="Flutter and Dart"/>
+
+</div>
+
+### Data Science & Machine Learning
+
+<div align="center">
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</div>
+
+### Natural Language Processing
+
+<div align="center">
+
+![NLTK](https://img.shields.io/badge/NLTK-142E48?style=for-the-badge)
+![Sastrawi](https://img.shields.io/badge/Sastrawi-142E48?style=for-the-badge)
+![TF IDF](https://img.shields.io/badge/TF--IDF-1F6FEB?style=for-the-badge)
+![Information Gain](https://img.shields.io/badge/Information_Gain-1F6FEB?style=for-the-badge)
+![Sentiment Analysis](https://img.shields.io/badge/Sentiment_Analysis-142E48?style=for-the-badge)
+
+</div>
+
+### Database
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark"
+     alt="Database Technologies"/>
+
+</div>
+
+### DevOps & Development Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman&theme=dark&perline=5"
+     alt="Development Tools"/>
+
+<br/>
+
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![WSL](https://img.shields.io/badge/WSL-142E48?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
+
+### System Integration
+
+<div align="center">
+
+![Python API](https://img.shields.io/badge/Python_API-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-142E48?style=for-the-badge&logo=json&logoColor=white)
+
+</div>
+
+---
+
+### Kompetensi Teknis
+
+| Bidang                      | Kompetensi                                              |
+| --------------------------- | ------------------------------------------------------- |
+| Backend Development         | REST API, CRUD, autentikasi, integrasi sistem           |
+| Web Development             | MVC, pengembangan dashboard, database integration       |
+| Mobile Development          | Cross-platform application, API integration             |
+| Data Science                | Data cleaning, preprocessing, EDA, visualisasi          |
+| Machine Learning            | CNB, SVM, MLP, GBM, KNN, Decision Tree                  |
+| Natural Language Processing | Text preprocessing, TF-IDF, Information Gain            |
+| Model Evaluation            | Confusion matrix, accuracy, precision, recall, F1-score |
+| Model Optimization          | GridSearchCV, hyperparameter tuning, cross-validation   |
+| Decision Support System     | SAW dan TOPSIS                                          |
+| DevOps Fundamentals         | Docker, Docker Compose, WSL                             |
+| Version Control             | Git, GitHub, branching, repository management           |
+
+### Penerapan Teknologi
+
+Teknologi tersebut saya gunakan dalam berbagai proyek akademik,
+penelitian, dan pengembangan aplikasi, dengan fokus pada integrasi
+antara rekayasa perangkat lunak dan pengolahan data.
 
 <!-- ================================================== -->
 <!-- FEATURED PROJECTS                                  -->
