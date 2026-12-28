@@ -347,47 +347,60 @@ flowchart TD
 
 ### Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/rigenputra02/Xscrapping-tool">
-    <img src="./assets/projects/xscraping-tool/card.svg"
-         width="48%"
-         alt="X Scraping Tool"/>
-</a>
-
-<img src="./assets/projects/laravel-auth/card.svg"
-     width="48%"
-     alt="Laravel Auth"/>
-
-<img src="./assets/projects/wine-quality/card.svg"
-     width="48%"
-     alt="Wine Quality Classification"/>
-
-<img src="./assets/projects/ci4-email-auth/card.svg"
-     width="48%"
-     alt="CodeIgniter Email Auth"/>
-
-</div>
+<table width="100%">
+    <tr>
+        <td width="50%" align="center">
+            <a href="https://github.com/rigenputra02/Xscrapping-tool">
+                <img src="./assets/projects/xscraping-tool/card.svg"
+                     width="100%"
+                     alt="X Scraping Tool"/>
+            </a>
+        </td>
+        <td width="50%" align="center">
+            <img src="./assets/projects/laravel-auth/card.svg"
+                 width="100%"
+                 alt="Laravel Auth"/>
+        </td>
+    </tr>
+    <tr>
+        <td width="50%" align="center">
+            <img src="./assets/projects/wine-quality/card.svg"
+                 width="100%"
+                 alt="Wine Quality Classification"/>
+        </td>
+        <td width="50%" align="center">
+            <img src="./assets/projects/ci4-email-auth/card.svg"
+                 width="100%"
+                 alt="CI4 Email Auth"/>
+        </td>
+    </tr>
+</table>
 
 ---
 
 ### Additional Projects
 
-<div align="center">
-
-<img src="./assets/projects/flutter-odoo/card.svg"
-     width="48%"
-     alt="Flutter and Odoo Integration"/>
-
-<img src="./assets/projects/spk/card.svg"
-     width="48%"
-     alt="Decision Support System"/>
-
-<img src="./assets/projects/java-gui/card.svg"
-     width="48%"
-     alt="Java GUI Application"/>
-
-</div>
+<table width="100%">
+    <tr>
+        <td width="50%" align="center">
+            <img src="./assets/projects/flutter-odoo/card.svg"
+                 width="100%"
+                 alt="Flutter and Odoo Integration"/>
+        </td>
+        <td width="50%" align="center">
+            <img src="./assets/projects/spk/card.svg"
+                 width="100%"
+                 alt="Decision Support System"/>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <img src="./assets/projects/java-gui/card.svg"
+                 width="50%"
+                 alt="Java GUI Application"/>
+        </td>
+    </tr>
+</table>
 
 <div align="center">
 
