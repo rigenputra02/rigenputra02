@@ -1,0 +1,66 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="65"
+     viewBox="0 0 1000 65"
+     role="img"
+     aria-label="Halo, selamat datang di profil saya">
+
+    <defs>
+        <clipPath id="typing">
+            <rect x="0"
+                  y="0"
+                  width="1000"
+                  height="65">
+
+                <animate attributeName="width"
+                         values="0;1000;1000;0"
+                         keyTimes="0;0.45;0.85;1"
+                         dur="7s"
+                         repeatCount="indefinite"/>
+
+            </rect>
+        </clipPath>
+    </defs>
+
+    <g font-family="Consolas, monospace"
+       font-size="27"
+       font-weight="600"
+       fill="#58A6FF">
+
+        <!-- Static fallback text -->
+        <text x="500"
+              y="42"
+              text-anchor="middle">
+
+            Halo, selamat datang di profil saya!
+
+            <set attributeName="visibility"
+                 to="hidden"
+                 begin="0s"
+                 dur="indefinite"/>
+
+        </text>
+
+        <!-- Animated text -->
+        <g clip-path="url(#typing)">
+
+            <text x="500"
+                  y="42"
+                  text-anchor="middle"
+                  opacity="0">
+
+                Halo, selamat datang di profil saya!
+
+                <animate attributeName="opacity"
+                         values="1;1;0;0"
+                         keyTimes="0;0.95;0.96;1"
+                         dur="7s"
+                         repeatCount="indefinite"/>
+
+            </text>
+
+        </g>
+
+    </g>
+</svg>

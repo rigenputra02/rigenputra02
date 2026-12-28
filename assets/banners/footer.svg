@@ -1,0 +1,75 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="200"
+     viewBox="0 0 1200 200"
+     role="img"
+     aria-label="Personal Portfolio Footer">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#142E48"/>
+
+        </linearGradient>
+
+        <clipPath id="rounded">
+            <rect width="1200"
+                  height="200"
+                  rx="16"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#rounded)">
+
+        <rect width="1200"
+              height="200"
+              fill="url(#background)"/>
+
+        <!-- Top wave -->
+        <path d="M0 0
+                 Q300 100 600 20
+                 T1200 30
+                 V0H0Z"
+              fill="#1F6FEB"
+              opacity="0.25"/>
+
+        <!-- Footer content -->
+        <g font-family="Segoe UI, Arial, sans-serif"
+           text-anchor="middle">
+
+            <text x="600"
+                  y="96"
+                  fill="#C9D1D9"
+                  font-size="26"
+                  font-weight="600">
+
+                Terus belajar, terus berkembang, dan terus berkarya.
+
+            </text>
+
+            <text x="600"
+                  y="136"
+                  fill="#8B949E"
+                  font-size="18"
+                  letter-spacing="2">
+
+                RIGEN FERDIAN SAPUTRA • PERSONAL PORTFOLIO
+
+            </text>
+
+        </g>
+
+        <!-- Bottom wave -->
+        <path d="M0 180
+                 Q300 140 600 180
+                 T1200 170
+                 V200H0Z"
+              fill="#1F6FEB"
+              opacity="0.30"/>
+
+    </g>
+</svg>

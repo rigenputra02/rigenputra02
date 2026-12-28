@@ -1,0 +1,170 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="420"
+     viewBox="0 0 1200 420"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">Rigen Ferdian Saputra</title>
+    <desc id="description">
+        Personal Portfolio - Software Development,
+        Data Science, and Machine Learning
+    </desc>
+
+    <defs>
+        <!-- Background gradient -->
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#142E48"/>
+        </linearGradient>
+
+        <!-- Grid pattern -->
+        <pattern id="grid"
+                 width="48"
+                 height="48"
+                 patternUnits="userSpaceOnUse">
+            <path d="M48 0H0V48"
+                  fill="none"
+                  stroke="#58A6FF"
+                  stroke-width="1"
+                  opacity="0.08"/>
+        </pattern>
+
+        <!-- Background glow -->
+        <radialGradient id="glow">
+            <stop offset="0%"
+                  stop-color="#1F6FEB"
+                  stop-opacity="0.30"/>
+            <stop offset="100%"
+                  stop-color="#1F6FEB"
+                  stop-opacity="0"/>
+        </radialGradient>
+
+        <clipPath id="rounded">
+            <rect width="1200"
+                  height="420"
+                  rx="20"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#rounded)">
+
+        <!-- Background -->
+        <rect width="1200"
+              height="420"
+              fill="url(#background)"/>
+
+        <rect width="1200"
+              height="420"
+              fill="url(#grid)"/>
+
+        <ellipse cx="600"
+                 cy="200"
+                 rx="540"
+                 ry="200"
+                 fill="url(#glow)"/>
+
+        <!-- Technology ornaments -->
+        <g fill="none"
+           stroke="#58A6FF"
+           stroke-width="2"
+           opacity="0.35">
+
+            <path d="M0 70H90L140 120H220"/>
+            <path d="M1200 70H1110L1060 120H980"/>
+            <path d="M0 310H90L140 260H220"/>
+            <path d="M1200 310H1110L1060 260H980"/>
+
+        </g>
+
+        <!-- Circuit nodes -->
+        <g fill="#58A6FF">
+            <circle cx="220" cy="120" r="6"/>
+            <circle cx="980" cy="120" r="6"/>
+            <circle cx="220" cy="260" r="6"/>
+            <circle cx="980" cy="260" r="6"/>
+        </g>
+
+        <!-- Portfolio label -->
+        <rect x="430"
+              y="44"
+              width="340"
+              height="42"
+              rx="21"
+              fill="#1F6FEB"
+              fill-opacity="0.15"
+              stroke="#1F6FEB"
+              stroke-opacity="0.5"/>
+
+        <g font-family="Segoe UI, Arial, sans-serif"
+           text-anchor="middle">
+
+            <text x="600"
+                  y="72"
+                  fill="#58A6FF"
+                  font-size="18"
+                  letter-spacing="4">
+                PERSONAL PORTFOLIO
+            </text>
+
+            <!-- Main name -->
+            <text x="600"
+                  y="174"
+                  fill="#F0F6FC"
+                  font-size="60"
+                  font-weight="700">
+                Rigen Ferdian Saputra
+            </text>
+
+            <!-- Professional identity -->
+            <text x="600"
+                  y="224"
+                  fill="#58A6FF"
+                  font-size="24">
+                Software Developer • Data Science • Machine Learning
+            </text>
+
+            <!-- Accent line -->
+            <path d="M520 256H680"
+                  stroke="#58A6FF"
+                  stroke-width="4"
+                  stroke-linecap="round"/>
+
+            <!-- Academic identity -->
+            <text x="600"
+                  y="298"
+                  fill="#8B949E"
+                  font-size="20"
+                  letter-spacing="4">
+                INFORMATICS ENGINEERING
+            </text>
+
+            <text x="600"
+                  y="330"
+                  fill="#8B949E"
+                  font-size="17">
+                UIN Maulana Malik Ibrahim Malang
+            </text>
+
+        </g>
+
+        <!-- Decorative waves -->
+        <path d="M0 360
+                 Q300 440 600 360
+                 T1200 360
+                 V420H0Z"
+              fill="#1F6FEB"
+              opacity="0.16"/>
+
+        <path d="M0 390
+                 Q300 330 600 390
+                 T1200 390
+                 V420H0Z"
+              fill="#58A6FF"
+              opacity="0.12"/>
+
+    </g>
+</svg>

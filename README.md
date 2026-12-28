@@ -1,18 +1,28 @@
+<!-- ================================================== -->
+<!-- HEADER                                             -->
+<!-- ================================================== -->
+
 <div align="center">
 
-# Halo, saya Rigen Ferdian Saputra
+<img src="./assets/banners/header.svg"
+     width="100%"
+     alt="Rigen Ferdian Saputra"/>
 
-**Software Developer | Data Science | Machine Learning**
-
-Teknik Informatika — UIN Maulana Malik Ibrahim Malang
+<img src="./assets/animations/typing.svg"
+     width="100%"
+     alt="Halo, selamat datang di profil saya!"/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rigenputra02&color=1f6feb&style=flat-square&label=Pengunjung+Profil)
 
 </div>
 
+<!-- ================================================== -->
+<!-- ABOUT ME                                           -->
+<!-- ================================================== -->
+
 ---
 
-## Tentang Saya
+## 01. Tentang Saya
 
 Saya merupakan mahasiswa tingkat akhir Program Studi
 Teknik Informatika yang memiliki ketertarikan pada
@@ -31,9 +41,13 @@ terstruktur, dan berorientasi pada penyelesaian masalah.
 - Machine Learning
 - Natural Language Processing
 
+<!-- ================================================== -->
+<!-- TECHNOLOGY STACK                                   -->
+<!-- ================================================== -->
+
 ---
 
-## Teknologi dan Keahlian
+## 02. Teknologi dan Keahlian
 
 ### Bahasa Pemrograman
 
@@ -43,9 +57,13 @@ terstruktur, dan berorientasi pada penyelesaian masalah.
 
 ![Tools](https://skillicons.dev/icons?i=laravel,flutter,mysql,docker,git,github,vscode)
 
+<!-- ================================================== -->
+<!-- FEATURED PROJECTS                                  -->
+<!-- ================================================== -->
+
 ---
 
-## Proyek Unggulan
+## 03. Proyek Unggulan
 
 | Proyek                      | Bidang                    |
 | --------------------------- | ------------------------- |
@@ -55,10 +73,16 @@ terstruktur, dan berorientasi pada penyelesaian masalah.
 | Wine Quality Classification | Machine Learning          |
 | CI4 Email Auth              | Web Development           |
 
+<!-- ================================================== -->
+<!-- FOOTER                                             -->
+<!-- ================================================== -->
+
 ---
 
 <div align="center">
 
-_Terus belajar, terus berkembang, dan terus berkarya._
+<img src="./assets/banners/footer.svg"
+     width="100%"
+     alt="Personal Portfolio Footer"/>
 
 </div>
