@@ -1,0 +1,143 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="490"
+     viewBox="0 0 1000 490"
+     role="img"
+     aria-labelledby="title desc">
+
+    <title id="title">Developer Terminal Profile</title>
+    <desc id="desc">
+        Profil pengembang Rigen Ferdian Saputra
+        dalam tampilan terminal.
+    </desc>
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#142E48"/>
+        </linearGradient>
+
+        <clipPath id="rounded">
+            <rect width="1000"
+                  height="490"
+                  rx="16"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#rounded)">
+
+        <!-- Terminal Background -->
+        <rect width="1000"
+              height="490"
+              fill="url(#background)"/>
+
+        <!-- Terminal Title Bar -->
+        <rect width="1000"
+              height="50"
+              fill="#21262D"/>
+
+        <!-- Window Controls -->
+        <circle cx="25" cy="25" r="7" fill="#FF5F57"/>
+        <circle cx="48" cy="25" r="7" fill="#FEBC2E"/>
+        <circle cx="71" cy="25" r="7" fill="#28C840"/>
+
+        <text x="500"
+              y="31"
+              text-anchor="middle"
+              font-family="Consolas, monospace"
+              font-size="16"
+              fill="#8B949E">
+            rigen@developer: ~
+        </text>
+
+        <!-- Terminal Content -->
+        <g font-family="Consolas, monospace"
+           font-size="20">
+
+            <text x="30" y="90" fill="#58A6FF">
+                rigen@developer:~$ whoami
+            </text>
+
+            <text x="30" y="120" fill="#C9D1D9">
+                Rigen Ferdian Saputra
+            </text>
+
+            <text x="30" y="165" fill="#58A6FF">
+                rigen@developer:~$ cat profile.json
+            </text>
+
+            <text x="30" y="200" fill="#C9D1D9">{</text>
+
+            <text x="55" y="230">
+                <tspan fill="#79C0FF">"username"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"rigenputra02",</tspan>
+            </text>
+
+            <text x="55" y="260">
+                <tspan fill="#79C0FF">"education"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"Informatics Engineering",</tspan>
+            </text>
+
+            <text x="55" y="290">
+                <tspan fill="#79C0FF">"location"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"Indonesia",</tspan>
+            </text>
+
+            <text x="55" y="320">
+                <tspan fill="#79C0FF">"focus"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"Backend Development",</tspan>
+            </text>
+
+            <text x="55" y="350">
+                <tspan fill="#79C0FF">"interest"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"Data Science &amp; Machine Learning",</tspan>
+            </text>
+
+            <text x="55" y="380">
+                <tspan fill="#79C0FF">"status"</tspan>
+                <tspan fill="#C9D1D9">: </tspan>
+                <tspan fill="#A5D6FF">"Open to Opportunities"</tspan>
+            </text>
+
+            <text x="30" y="410" fill="#C9D1D9">}</text>
+
+            <text x="30" y="455" fill="#58A6FF">
+                rigen@developer:~$
+            </text>
+
+            <!-- Blinking Cursor -->
+            <rect x="258"
+                  y="438"
+                  width="12"
+                  height="22"
+                  fill="#39D353">
+
+                <animate attributeName="opacity"
+                         values="1;1;0;0;1"
+                         keyTimes="0;0.49;0.5;0.99;1"
+                         dur="1.2s"
+                         repeatCount="indefinite"/>
+
+            </rect>
+
+        </g>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.5"
+          y="0.5"
+          width="999"
+          height="489"
+          rx="16"
+          fill="none"
+          stroke="#30363D"/>
+
+</svg>

@@ -24,22 +24,71 @@
 
 ## 01. Tentang Saya
 
-Saya merupakan mahasiswa tingkat akhir Program Studi
-Teknik Informatika yang memiliki ketertarikan pada
-pengembangan perangkat lunak, analisis data, dan
-pembelajaran mesin.
+Saya adalah **Rigen Ferdian Saputra**, mahasiswa tingkat akhir
+Program Studi Teknik Informatika UIN Maulana Malik Ibrahim Malang
+yang memiliki ketertarikan pada pengembangan perangkat lunak,
+analisis data, dan pembelajaran mesin.
 
-Saya senang mengeksplorasi teknologi serta mengembangkan
-solusi digital melalui pendekatan yang sistematis,
-terstruktur, dan berorientasi pada penyelesaian masalah.
+Saya memiliki pengalaman dalam mengembangkan aplikasi berbasis web,
+sistem backend, integrasi API, pengelolaan basis data, serta
+implementasi algoritma Machine Learning untuk menyelesaikan
+berbagai permasalahan berbasis data.
+
+Bagi saya, teknologi bukan hanya tentang menulis kode,
+melainkan tentang bagaimana sebuah solusi dirancang,
+dikembangkan, dan memberikan manfaat.
+
+<div align="center">
+
+<img src="./assets/banners/about-terminal.svg"
+     width="100%"
+     alt="Developer Terminal Profile"/>
+
+</div>
+
+### Bidang Keilmuan
+
+<div align="center">
+
+<img src="./assets/banners/expertise.svg"
+     width="100%"
+     alt="Software Development, Backend Engineering,
+     Data Science, dan Machine Learning"/>
+
+</div>
 
 ### Fokus Pengembangan
 
-- Software Development
-- Backend Engineering
-- Data Science
-- Machine Learning
-- Natural Language Processing
+| Bidang                      | Fokus                                       |
+| --------------------------- | ------------------------------------------- |
+| Software Engineering        | Pengembangan aplikasi dan arsitektur sistem |
+| Backend Development         | REST API, autentikasi, dan basis data       |
+| Data Science                | Pengolahan, analisis, dan visualisasi data  |
+| Machine Learning            | Klasifikasi dan evaluasi model              |
+| Natural Language Processing | Analisis sentimen dan pengolahan teks       |
+| DevOps Fundamentals         | Containerization menggunakan Docker         |
+
+### Aktivitas dan Pengembangan
+
+- Mengembangkan **Sentapera**, sistem analisis sentimen
+  kebijakan Tapera berbasis Laravel dan Python.
+- Mengeksplorasi pengembangan aplikasi backend dan integrasi API.
+- Mempelajari implementasi Machine Learning dalam aplikasi nyata.
+- Mengembangkan kompetensi dalam pengelolaan sistem berbasis Docker.
+- Terbuka terhadap kesempatan kerja, kolaborasi, dan proyek baru.
+
+### Prinsip Pengembangan
+
+> Teknologi yang baik bukan hanya mampu menyelesaikan masalah,
+> tetapi juga mudah dipahami, dikembangkan, dan memberikan manfaat.
+
+<div align="center">
+
+![Open to Work](https://img.shields.io/badge/Open%20to-Work-1F6FEB?style=for-the-badge)
+
+![Collaboration](https://img.shields.io/badge/Open%20to-Collaboration-238636?style=for-the-badge)
+
+</div>
 
 <!-- ================================================== -->
 <!-- TECHNOLOGY STACK                                   -->
