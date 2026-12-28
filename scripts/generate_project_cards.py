@@ -1,4 +1,3 @@
-
 from pathlib import Path
 from html import escape
 
@@ -13,76 +12,58 @@ PROJECTS = [
         "category": "DATA COLLECTION",
         "description": [
             "Pengumpulan data media sosial X",
-            "untuk kebutuhan analisis teks."
+            "untuk kebutuhan analisis teks.",
         ],
-        "stack": "Python | Data Collection"
+        "stack": "Python | Data Collection",
     },
     {
         "slug": "laravel-auth",
         "number": "02",
         "name": "Laravel Auth",
         "category": "BACKEND DEVELOPMENT",
-        "description": [
-            "Sistem autentikasi pengguna",
-            "dan pengelolaan akun."
-        ],
-        "stack": "Laravel | PHP | MySQL | Docker"
+        "description": ["Sistem autentikasi pengguna", "dan pengelolaan akun."],
+        "stack": "Laravel | PHP | MySQL | Docker",
     },
     {
         "slug": "wine-quality",
         "number": "03",
         "name": "Wine Quality",
         "category": "MACHINE LEARNING",
-        "description": [
-            "Klasifikasi kualitas anggur",
-            "dan evaluasi algoritma ML."
-        ],
-        "stack": "Python | MLP | GBM | KNN"
+        "description": ["Klasifikasi kualitas anggur", "dan evaluasi algoritma ML."],
+        "stack": "Python | MLP | GBM | KNN",
     },
     {
         "slug": "ci4-email-auth",
         "number": "04",
         "name": "CI4 Email Auth",
         "category": "WEB DEVELOPMENT",
-        "description": [
-            "Registrasi, verifikasi email,",
-            "dan pemulihan kata sandi."
-        ],
-        "stack": "CodeIgniter | PHP | MySQL"
+        "description": ["Registrasi, verifikasi email,", "dan pemulihan kata sandi."],
+        "stack": "CodeIgniter | PHP | MySQL",
     },
     {
         "slug": "flutter-odoo",
         "number": "05",
         "name": "Flutter & Odoo",
         "category": "MOBILE DEVELOPMENT",
-        "description": [
-            "Integrasi aplikasi mobile",
-            "dengan sistem ERP Odoo."
-        ],
-        "stack": "Flutter | Dart | Odoo | API"
+        "description": ["Integrasi aplikasi mobile", "dengan sistem ERP Odoo."],
+        "stack": "Flutter | Dart | Odoo | API",
     },
     {
         "slug": "spk",
         "number": "06",
         "name": "SPK SAW & TOPSIS",
         "category": "DECISION SUPPORT SYSTEM",
-        "description": [
-            "Implementasi metode pengambilan",
-            "keputusan multikriteria."
-        ],
-        "stack": "SAW | TOPSIS"
+        "description": ["Implementasi metode pengambilan", "keputusan multikriteria."],
+        "stack": "SAW | TOPSIS",
     },
     {
         "slug": "java-gui",
         "number": "07",
         "name": "Java GUI Application",
         "category": "DESKTOP DEVELOPMENT",
-        "description": [
-            "Pengembangan aplikasi desktop",
-            "berbasis antarmuka grafis."
-        ],
-        "stack": "Java | GUI"
-    }
+        "description": ["Pengembangan aplikasi desktop", "berbasis antarmuka grafis."],
+        "stack": "Java | GUI",
+    },
 ]
 
 
@@ -95,11 +76,11 @@ def generate_card(project):
     description = "\n".join(
         f'<text x="28" y="{137 + i * 25}" '
         f'font-size="19" fill="#C9D1D9">'
-        f'{escape(line)}</text>'
+        f"{escape(line)}</text>"
         for i, line in enumerate(project["description"])
     )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg"
     width="580" height="250"
     viewBox="0 0 580 250"
     role="img" aria-label="{name}">
@@ -158,7 +139,7 @@ def generate_card(project):
         </text>
 
     </g>
-</svg>'''
+</svg>"""
 
 
 def main():
@@ -167,10 +148,7 @@ def main():
         directory.mkdir(parents=True, exist_ok=True)
 
         output = directory / "card.svg"
-        output.write_text(
-            generate_card(project),
-            encoding="utf-8"
-        )
+        output.write_text(generate_card(project), encoding="utf-8")
 
         print(f"[PASS] {output.relative_to(ROOT)}")
 
