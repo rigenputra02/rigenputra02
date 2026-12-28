@@ -1,0 +1,51 @@
+
+{
+    "version": "0.7.0",
+    "profile": {
+        "username": "rigenputra02",
+        "name": "Rigen Ferdian Saputra"
+    },
+    "theme": {
+        "name": "Midnight Blue",
+        "background": "0D1117",
+        "surface": "161B22",
+        "secondary_surface": "142E48",
+        "primary": "1F6FEB",
+        "highlight": "58A6FF",
+        "text": "C9D1D9",
+        "muted": "8B949E",
+        "border": "30363D"
+    },
+    "statistics": {
+        "enabled": true,
+        "show_icons": true,
+        "include_all_commits": true,
+        "locale": "id",
+        "border_radius": 12
+    },
+    "languages": {
+        "enabled": true,
+        "layout": "compact",
+        "langs_count": 8
+    },
+    "streak": {
+        "enabled": true
+    },
+    "activity_graph": {
+        "enabled": true,
+        "area": true,
+        "hide_border": true
+    },
+    "trophies": {
+        "enabled": true,
+        "theme": "algolia",
+        "column": 4,
+        "collapsible": true
+    },
+    "providers": {
+        "statistics": "https://github-readme-stats.vercel.app",
+        "streak": "https://streak-stats.demolab.com",
+        "activity_graph": "https://github-readme-activity-graph.vercel.app",
+        "trophies": "https://github-profile-trophy.vercel.app"
+    }
+}
